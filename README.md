@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Axel 👋</h1>
 
 <p align="center">
-  Frontend developer at <a href="https://coding-pioneers.com">Coding Pioneers</a> · freelancing at <a href="https://webentwicklung-huxel.de">webentwicklung-huxel.de</a><br>
+  Frontend developer at <a href="https://coding-pioneers.com">Coding Pioneers</a> · freelancing as <a href="https://webentwicklung-huxel.de">Webentwicklung Huxel</a>: WordPress websites for businesses in Bellheim, the Südpfalz and around Karlsruhe<br>
   I build WordPress sites that are fast and look exactly like the Figma file. Usually on the second try.
 </p>
 
