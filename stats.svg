@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-labelledby="title desc">
+  <title id="title">Axel's commit stats</title>
+  <desc id="desc">2,915 commits by hand in 26 repos over the last 12 months, 221 active days, longest streak 14 days, 958 pull requests merged (94 % of those opened), peak hour 9:00.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 13px; }
+    .value { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .label { font-size: 13px; }
+    .heading { font-size: 14px; font-weight: 600; }
+    .small { font-size: 12px; font-variant-numeric: tabular-nums; }
+  </style>
+  <rect x="0.5" y="0.5" width="819" height="459" rx="12" fill="#ffffff" stroke="#e6e0db"/>
+  <text x="28" y="44" class="title" fill="#29221f">Behind the private repos</text>
+  <text x="28" y="66" class="subtitle" fill="#5c534e">Last 12 months, numbers only. No code leaves the building.</text>
+  <text x="792" y="44" class="small" text-anchor="end" fill="#757575">updated 2026-12-05</text>
+  
+    <rect x="28" y="88" width="182" height="72" rx="8" fill="#f6f3f1"/>
+    <text x="44" y="124" class="value" fill="#29221f">2,915</text>
+    <text x="44" y="146" class="label" fill="#5c534e">commits by hand</text>
+    <rect x="222" y="88" width="182" height="72" rx="8" fill="#f6f3f1"/>
+    <text x="238" y="124" class="value" fill="#29221f">221</text>
+    <text x="238" y="146" class="label" fill="#5c534e">active days</text>
+    <rect x="416" y="88" width="182" height="72" rx="8" fill="#f6f3f1"/>
+    <text x="432" y="124" class="value" fill="#29221f">14 days</text>
+    <text x="432" y="146" class="label" fill="#5c534e">longest streak</text>
+    <rect x="610" y="88" width="182" height="72" rx="8" fill="#f6f3f1"/>
+    <text x="626" y="124" class="value" fill="#29221f">26</text>
+    <text x="626" y="146" class="label" fill="#5c534e">repos touched</text>
+  
+    <rect x="28" y="172" width="376" height="72" rx="8" fill="#f6f3f1"/>
+    <text x="44" y="208" class="value" fill="#29221f">958</text>
+    <text x="44" y="230" class="label" fill="#5c534e">pull requests merged</text>
+    <rect x="416" y="172" width="376" height="72" rx="8" fill="#f6f3f1"/>
+    <text x="432" y="208" class="value" fill="#29221f">94 %</text>
+    <text x="432" y="230" class="label" fill="#5c534e">of 1,022 opened PRs merged</text>
+  <g transform="translate(0 84)">
+  
+    <text x="28" y="184" class="heading" fill="#29221f">What I commit</text>
+    <path d="M32,198H81.85660377358491V212H32Q28,212 28,208V202Q28,198 32,198Z" fill="#1a7fb8"><title>feat: 446 (15 %)</title></path><path d="M83.85660377358491,198H145.9245283018868V212H83.85660377358491V198Z" fill="#eb6834"><title>fix: 514 (18 %)</title></path><path d="M147.9245283018868,198H184.1509433962264V212H147.9245283018868V198Z" fill="#1baf7a"><title>chore, docs &amp; tests: 300 (10 %)</title></path><path d="M186.1509433962264,198H239.1622641509434V212H186.1509433962264V198Z" fill="#4a3aa7"><title>refactor &amp; style: 439 (15 %)</title></path><path d="M241.1622641509434,198H384Q388,198 388,202V208Q388,212 384,212H241.1622641509434V198Z" fill="#e87ba4"><title>freestyle (no prefix): 1,216 (42 %)</title></path>
+    <rect x="28" y="231" width="10" height="10" rx="2" fill="#1a7fb8"/>
+    <text x="46" y="240" class="small" fill="#5c534e"><tspan fill="#29221f" font-weight="600">15 %</tspan>  feat</text>
+    <rect x="28" y="255" width="10" height="10" rx="2" fill="#eb6834"/>
+    <text x="46" y="264" class="small" fill="#5c534e"><tspan fill="#29221f" font-weight="600">18 %</tspan>  fix</text>
+    <rect x="28" y="279" width="10" height="10" rx="2" fill="#1baf7a"/>
+    <text x="46" y="288" class="small" fill="#5c534e"><tspan fill="#29221f" font-weight="600">10 %</tspan>  chore, docs &amp; tests</text>
+    <rect x="214" y="231" width="10" height="10" rx="2" fill="#4a3aa7"/>
+    <text x="232" y="240" class="small" fill="#5c534e"><tspan fill="#29221f" font-weight="600">15 %</tspan>  refactor &amp; style</text>
+    <rect x="214" y="255" width="10" height="10" rx="2" fill="#e87ba4"/>
+    <text x="232" y="264" class="small" fill="#5c534e"><tspan fill="#29221f" font-weight="600">42 %</tspan>  freestyle (no prefix)</text>
+  
+    <text x="432" y="184" class="heading" fill="#29221f">When I commit <tspan class="small" font-weight="400" fill="#757575">(Berlin time)</tspan></text>
+    <line x1="432" x2="792" y1="290.5" y2="290.5" stroke="#d9d1cb"/>
+    <path d="M522,290V290Q522,288 524,288H532Q534,288 534,290V290Z" fill="#1a7fb8"><title>06:00 – 2 commits</title></path><path d="M537,290V271.8975741239892Q537,267.8975741239892 541,267.8975741239892H545Q549,267.8975741239892 549,271.8975741239892V290Z" fill="#1a7fb8"><title>07:00 – 100 commits</title></path><path d="M552,290V218.18867924528303Q552,214.18867924528303 556,214.18867924528303H560Q564,214.18867924528303 564,218.18867924528303V290Z" fill="#1a7fb8"><title>08:00 – 343 commits</title></path><path d="M567,290V212Q567,208 571,208H575Q579,208 579,212V290Z" fill="#eb6834"><title>09:00 – 371 commits</title></path><path d="M582,290V227.47169811320754Q582,223.47169811320754 586,223.47169811320754H590Q594,223.47169811320754 594,227.47169811320754V290Z" fill="#1a7fb8"><title>10:00 – 301 commits</title></path><path d="M597,290V222.16711590296495Q597,218.16711590296495 601,218.16711590296495H605Q609,218.16711590296495 609,222.16711590296495V290Z" fill="#1a7fb8"><title>11:00 – 325 commits</title></path><path d="M612,290V235.20754716981133Q612,231.20754716981133 616,231.20754716981133H620Q624,231.20754716981133 624,235.20754716981133V290Z" fill="#1a7fb8"><title>12:00 – 266 commits</title></path><path d="M627,290V228.7978436657682Q627,224.7978436657682 631,224.7978436657682H635Q639,224.7978436657682 639,228.7978436657682V290Z" fill="#1a7fb8"><title>13:00 – 295 commits</title></path><path d="M642,290V224.59838274932616Q642,220.59838274932616 646,220.59838274932616H650Q654,220.59838274932616 654,224.59838274932616V290Z" fill="#1a7fb8"><title>14:00 – 314 commits</title></path><path d="M657,290V236.09164420485175Q657,232.09164420485175 661,232.09164420485175H665Q669,232.09164420485175 669,236.09164420485175V290Z" fill="#1a7fb8"><title>15:00 – 262 commits</title></path><path d="M672,290V264.60377358490564Q672,260.60377358490564 676,260.60377358490564H680Q684,260.60377358490564 684,264.60377358490564V290Z" fill="#1a7fb8"><title>16:00 – 133 commits</title></path><path d="M687,290V283.1698113207547Q687,279.1698113207547 691,279.1698113207547H695Q699,279.1698113207547 699,283.1698113207547V290Z" fill="#1a7fb8"><title>17:00 – 49 commits</title></path><path d="M702,290V287.59029649595686Q702,283.59029649595686 706,283.59029649595686H710Q714,283.59029649595686 714,287.59029649595686V290Z" fill="#1a7fb8"><title>18:00 – 29 commits</title></path><path d="M717,290V282.7277628032345Q717,278.7277628032345 721,278.7277628032345H725Q729,278.7277628032345 729,282.7277628032345V290Z" fill="#1a7fb8"><title>19:00 – 51 commits</title></path><path d="M732,290V287.811320754717Q732,283.811320754717 736,283.811320754717H740Q744,283.811320754717 744,287.811320754717V290Z" fill="#1a7fb8"><title>20:00 – 28 commits</title></path><path d="M747,290V288.6954177897574Q747,284.6954177897574 751,284.6954177897574H755Q759,284.6954177897574 759,288.6954177897574V290Z" fill="#1a7fb8"><title>21:00 – 24 commits</title></path><path d="M762,290V290Q762,286.2425876010782 765.7574123989218,286.2425876010782H770.2425876010782Q774,286.2425876010782 774,290V290Z" fill="#1a7fb8"><title>22:00 – 17 commits</title></path><path d="M777,290V290Q777,288 779,288H787Q789,288 789,290V290Z" fill="#1a7fb8"><title>23:00 – 5 commits</title></path><text x="573" y="200" class="small" text-anchor="middle" fill="#29221f" font-weight="600">peak 09:00</text><text x="438" y="308" class="small" text-anchor="middle" fill="#757575">00:00</text><text x="528" y="308" class="small" text-anchor="middle" fill="#757575">06:00</text><text x="618" y="308" class="small" text-anchor="middle" fill="#757575">12:00</text><text x="708" y="308" class="small" text-anchor="middle" fill="#757575">18:00</text>
+    <text x="432" y="336" class="small" fill="#5c534e">Night owl 0.8 % · weekend 2.6 % · busiest day Friday</text>
+  </g>
+  <text x="28" y="440" class="small" fill="#757575">Deploy-bot commits are not counted.</text>
+</svg>
